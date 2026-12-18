@@ -30,7 +30,7 @@ class LivingColorsComponent: public light::LightOutput, public Component {
 
 class LivingColorsCycleLightEffect : public light::LightEffect {
   public:
-    LivingColorsCycleLightEffect() : light::LightEffect("Color cycle") {}
+    explicit LivingColorsCycleLightEffect(const char *name) : light::LightEffect(name) {}
 
     void stop() override;
     void apply() override;
